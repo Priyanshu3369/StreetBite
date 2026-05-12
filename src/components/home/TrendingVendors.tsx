@@ -27,7 +27,7 @@ const VENDORS = [
     reviews: 3200,
     isOpen: true,
     waitTime: "5 min",
-    imageUrl: "https://images.unsplash.com/photo-1568227451056-bea8f615f212?q=80&w=800&auto=format&fit=crop",
+    imageUrl: "https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=800&auto=format&fit=crop",
     isVerified: true,
   },
   {
@@ -84,6 +84,7 @@ export function TrendingVendors() {
                   src={vendor.imageUrl}
                   alt={vendor.name}
                   fill
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute top-3 left-3 flex flex-col gap-2">
